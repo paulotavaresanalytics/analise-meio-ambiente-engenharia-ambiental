@@ -1,0 +1,9 @@
+cidade,uf,emissao_total_co2_ton,poluicao_media,desmatamento_total_ha,qualidade_media_agua,temperatura_media_anual,classificacao_risco_ambiental
+Belém,PA,12635.45,54.3,2526.34,73.02,31.46,Médio
+Cuiabá,MT,11817.25,68.3,2980.74,65.55,33.21,Alto
+Manaus,AM,13940.58,58.63,2732.7,70.58,31.13,Médio
+Marabá,PA,13273.95,62.86,2850.68,64.31,31.86,Alto
+Palmas,TO,9606.17,57.08,2211.62,72.47,29.78,Baixo
+Porto Velho,RO,10981.35,60.44,2673.31,69.35,32.2,Alto
+Rio Branco,AC,9199.95,46.41,1951.94,76.08,30.17,Baixo
+São Luís,MA,10535.54,62.45,1654.37,68.3,30.22,Médio
