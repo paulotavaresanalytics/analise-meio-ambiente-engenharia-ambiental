@@ -132,6 +132,3 @@ python src/analysis.py
 
 ## Observação importante
 Este projeto foi desenvolvido com **dados fictícios e ilustrativos**, sem qualquer vínculo com empresas, cidades ou medições reais.
-
-## Autor
-Projeto desenvolvido para portfólio profissional em análise de dados.
